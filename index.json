@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "generated": "2026-12-04T05:17:45Z",
+  "generated": "2026-12-04T08:51:05Z",
   "references": {
     "0.59.1": "3c1378e92a423569",
     "0.59.2": "f78e8241e9ba25e8",
@@ -9,7 +9,7 @@
     "0.60.3": "8391b66c4d6e0777",
     "0.60.4": "8391b66c4d6e0777",
     "0.61.1": "384a2d5e9f395194",
-    "develop": "daebfa75629b0ba4"
+    "develop": "b61de00fd75f91ef"
   },
   "languages": [
     {
@@ -26,7 +26,7 @@
         "3d6aecabec3cefd3": 100,
         "8391b66c4d6e0777": 98,
         "384a2d5e9f395194": 90,
-        "daebfa75629b0ba4": 84
+        "b61de00fd75f91ef": 83
       }
     },
     {
@@ -43,7 +43,7 @@
         "3d6aecabec3cefd3": 95,
         "8391b66c4d6e0777": 94,
         "384a2d5e9f395194": 87,
-        "daebfa75629b0ba4": 80
+        "b61de00fd75f91ef": 80
       }
     },
     {
@@ -60,7 +60,24 @@
         "3d6aecabec3cefd3": 4,
         "8391b66c4d6e0777": 4,
         "384a2d5e9f395194": 4,
-        "daebfa75629b0ba4": 4
+        "b61de00fd75f91ef": 4
+      }
+    },
+    {
+      "code": "ko",
+      "name": "한국어",
+      "version": 1,
+      "commit": "b952892e37699c3d4fc9a2772a6de02f6eeffe69",
+      "path": "languages/ko.json",
+      "size": 40350,
+      "sha256": "eff2d4cc1f38e77c89206c06f2c6be7164c9d95574f48f1c146aacd68d8e06e3",
+      "coverage": {
+        "3c1378e92a423569": 12,
+        "f78e8241e9ba25e8": 12,
+        "3d6aecabec3cefd3": 12,
+        "8391b66c4d6e0777": 12,
+        "384a2d5e9f395194": 11,
+        "b61de00fd75f91ef": 11
       }
     },
     {
@@ -77,7 +94,7 @@
         "3d6aecabec3cefd3": 80,
         "8391b66c4d6e0777": 80,
         "384a2d5e9f395194": 80,
-        "daebfa75629b0ba4": 74
+        "b61de00fd75f91ef": 74
       }
     },
     {
@@ -94,7 +111,7 @@
         "3d6aecabec3cefd3": 99,
         "8391b66c4d6e0777": 100,
         "384a2d5e9f395194": 98,
-        "daebfa75629b0ba4": 91
+        "b61de00fd75f91ef": 91
       }
     }
   ]
