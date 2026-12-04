@@ -1,12 +1,12 @@
 {
   "formatVersion": 2,
-  "code": "fr",
-  "name": "Français",
+  "code": "tr",
+  "isim": "Türkçe",
   "plural": "one_is_0_1",
-  "notes": "Glossary and register: https://github.com/nota-daw/nota/blob/develop/specs/068-ui-language/glossary.md. Actions use the infinitive; sentence case; device and parameter names stay English. Keys are the English reference's keys (Nota.Application/Localization/en.json); counted texts take {\"one\", \"other\"} and French counts 0 and 1 as one.",
+  "notlar": "Glossary and register: https://github.com/nota-daw/nota/blob/develop/specs/068-ui-language/glossary.md. Actions use the infinitive; sentence case; device and parameter names stay English. Keys are the English reference's keys (Nota.Application/Localization/en.json); counted texts take {\"one\", \"other\"} and French counts 0 and 1 as one.",
   "strings": {
     "about.2026_egor_khindikaynen_ambertape": "© 2026 Egor Khindikaynen (Ambertape)",
-    "about.desktop_daw_agplv3": "DAW de bureau · AGPLv3",
+    "Masaüstü Dijital Ses İşleme Yazılımı Hakkında – AGPLv3 Lisansı": "DAW de bureau · AGPLv3",
     "about.engine": "Moteur {0}",
     "about.free_software_under_the_gnu": "Logiciel libre sous licence GNU AGPLv3.",
     "about.includes_third_party_software_juce": "Inclut des logiciels tiers (JUCE, Avalonia, miniaudio, RtMidi, dr_libs, Signalsmith, HIIR). Voir LICENSES/THIRD-PARTY-NOTICES.md pour les mentions de droits d’auteur et d’attribution.",
