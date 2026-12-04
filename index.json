@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "generated": "2026-12-04T08:51:05Z",
+  "generated": "2026-12-04T10:02:38Z",
   "references": {
     "0.59.1": "3c1378e92a423569",
     "0.59.2": "f78e8241e9ba25e8",
@@ -9,7 +9,7 @@
     "0.60.3": "8391b66c4d6e0777",
     "0.60.4": "8391b66c4d6e0777",
     "0.61.1": "384a2d5e9f395194",
-    "develop": "b61de00fd75f91ef"
+    "develop": "14db5db6c36a5c64"
   },
   "languages": [
     {
@@ -26,7 +26,7 @@
         "3d6aecabec3cefd3": 100,
         "8391b66c4d6e0777": 98,
         "384a2d5e9f395194": 90,
-        "b61de00fd75f91ef": 83
+        "14db5db6c36a5c64": 83
       }
     },
     {
@@ -43,24 +43,24 @@
         "3d6aecabec3cefd3": 95,
         "8391b66c4d6e0777": 94,
         "384a2d5e9f395194": 87,
-        "b61de00fd75f91ef": 80
+        "14db5db6c36a5c64": 80
       }
     },
     {
       "code": "id",
       "name": "Bahasa Indonesia",
-      "version": 1,
-      "commit": "d288f344be62a3903b1686454170aee2d04ad92a",
+      "version": 2,
+      "commit": "20fb61ce2226127ddfeb94e709ebe4029c2f8f16",
       "path": "languages/id.json",
-      "size": 12852,
-      "sha256": "8ee211979a95dec1a93e5d6b7704238a54f340bdc2db1abf7510067ff1b7da40",
+      "size": 129852,
+      "sha256": "bec5dcedc69ae0215aecfc1a38a873da8282eb3a8e5423ac646423737304694c",
       "coverage": {
-        "3c1378e92a423569": 5,
-        "f78e8241e9ba25e8": 5,
-        "3d6aecabec3cefd3": 4,
-        "8391b66c4d6e0777": 4,
-        "384a2d5e9f395194": 4,
-        "b61de00fd75f91ef": 4
+        "3c1378e92a423569": 46,
+        "f78e8241e9ba25e8": 46,
+        "3d6aecabec3cefd3": 49,
+        "8391b66c4d6e0777": 49,
+        "384a2d5e9f395194": 45,
+        "14db5db6c36a5c64": 42
       }
     },
     {
@@ -77,7 +77,7 @@
         "3d6aecabec3cefd3": 12,
         "8391b66c4d6e0777": 12,
         "384a2d5e9f395194": 11,
-        "b61de00fd75f91ef": 11
+        "14db5db6c36a5c64": 11
       }
     },
     {
@@ -94,7 +94,7 @@
         "3d6aecabec3cefd3": 80,
         "8391b66c4d6e0777": 80,
         "384a2d5e9f395194": 80,
-        "b61de00fd75f91ef": 74
+        "14db5db6c36a5c64": 74
       }
     },
     {
@@ -111,7 +111,7 @@
         "3d6aecabec3cefd3": 99,
         "8391b66c4d6e0777": 100,
         "384a2d5e9f395194": 98,
-        "b61de00fd75f91ef": 91
+        "14db5db6c36a5c64": 90
       }
     }
   ]
