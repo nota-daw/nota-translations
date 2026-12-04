@@ -12,6 +12,7 @@ request to this repository: no build of Nota, no waiting for a release.
 | Русский | [`languages/ru.json`](languages/ru.json) |
 | 简体中文 | [`languages/zh.json`](languages/zh.json) |
 | Indonesia | [`languages/id.json`](languages/id.json) |
+| Magyar | [`languages/hu.json`](languages/hu.json) |
 
 ## How it fits together
 
