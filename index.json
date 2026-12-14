@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "generated": "2026-12-12T19:44:36Z",
+  "generated": "2026-12-14T07:45:30Z",
   "references": {
     "0.59.1": "3c1378e92a423569",
     "0.59.2": "f78e8241e9ba25e8",
@@ -12,7 +12,7 @@
     "0.62.1": "44460e1f1e62f905",
     "0.62.2": "1dbdb295545dd31f",
     "0.62.3": "d7b238fd6bca8ecd",
-    "develop": "4c62651cec0437bc"
+    "develop": "a926e093bcd1a140"
   },
   "languages": [
     {
@@ -32,27 +32,27 @@
         "44460e1f1e62f905": 82,
         "1dbdb295545dd31f": 80,
         "d7b238fd6bca8ecd": 76,
-        "4c62651cec0437bc": 74
+        "a926e093bcd1a140": 73
       }
     },
     {
       "code": "fr",
       "name": "Français",
-      "version": 5,
-      "commit": "d288f344be62a3903b1686454170aee2d04ad92a",
+      "version": 6,
+      "commit": "4a3cdf766851bf209556bd1937188e12fec1210e",
       "path": "languages/fr.json",
-      "size": 407474,
-      "sha256": "d275ade011bd6bf5bfb59c25c8176eb5ba6bee9494c7759927ae286300ec2971",
+      "size": 498028,
+      "sha256": "9e9e3b77d9635352ba9d8248d983736cff5c3e3be3f1a8ae8b9e064378ad7b5e",
       "coverage": {
-        "3c1378e92a423569": 100,
-        "f78e8241e9ba25e8": 100,
-        "3d6aecabec3cefd3": 95,
-        "8391b66c4d6e0777": 94,
-        "384a2d5e9f395194": 87,
-        "44460e1f1e62f905": 79,
-        "1dbdb295545dd31f": 76,
-        "d7b238fd6bca8ecd": 73,
-        "4c62651cec0437bc": 71
+        "3c1378e92a423569": 91,
+        "f78e8241e9ba25e8": 91,
+        "3d6aecabec3cefd3": 98,
+        "8391b66c4d6e0777": 99,
+        "384a2d5e9f395194": 99,
+        "44460e1f1e62f905": 99,
+        "1dbdb295545dd31f": 99,
+        "d7b238fd6bca8ecd": 100,
+        "a926e093bcd1a140": 99
       }
     },
     {
@@ -72,7 +72,7 @@
         "44460e1f1e62f905": 99,
         "1dbdb295545dd31f": 96,
         "d7b238fd6bca8ecd": 92,
-        "4c62651cec0437bc": 89
+        "a926e093bcd1a140": 88
       }
     },
     {
@@ -92,7 +92,7 @@
         "44460e1f1e62f905": 41,
         "1dbdb295545dd31f": 40,
         "d7b238fd6bca8ecd": 38,
-        "4c62651cec0437bc": 37
+        "a926e093bcd1a140": 37
       }
     },
     {
@@ -112,7 +112,7 @@
         "44460e1f1e62f905": 11,
         "1dbdb295545dd31f": 11,
         "d7b238fd6bca8ecd": 10,
-        "4c62651cec0437bc": 10
+        "a926e093bcd1a140": 10
       }
     },
     {
@@ -132,7 +132,7 @@
         "44460e1f1e62f905": 73,
         "1dbdb295545dd31f": 71,
         "d7b238fd6bca8ecd": 67,
-        "4c62651cec0437bc": 65
+        "a926e093bcd1a140": 65
       }
     },
     {
@@ -152,7 +152,7 @@
         "44460e1f1e62f905": 89,
         "1dbdb295545dd31f": 86,
         "d7b238fd6bca8ecd": 83,
-        "4c62651cec0437bc": 80
+        "a926e093bcd1a140": 80
       }
     }
   ]
